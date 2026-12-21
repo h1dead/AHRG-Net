@@ -70,3 +70,7 @@ The archived training used seeds 1821–1823, Adam (`lr=0.001`, `weight_decay=1e
 - [DCASE 2026](https://dcase.community/)
 - [Bird Sound Dataset (BSD)](https://github.com/nttcslab/bird-sound-dataset)
 - [LAION-CLAP](https://github.com/LAION-AI/CLAP)
+
+## Technical Report
+
+[Read the AHRG-Net Technical Report](paper/AHRG_Net_Technical_Report_Public_GitHub.pdf)
