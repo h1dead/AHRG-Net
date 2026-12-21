@@ -73,4 +73,4 @@ The archived training used seeds 1821–1823, Adam (`lr=0.001`, `weight_decay=1e
 
 ## Technical Report
 
-[Read the AHRG-Net Technical Report](paper/AHRG_Net_Technical_Report_Public_GitHub.pdf)
+[Read the AHRG-Net Technical Report](paper/technical_report_daddys.pdf)
