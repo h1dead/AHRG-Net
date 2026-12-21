@@ -1,6 +1,6 @@
 # AHRG-Net: Hierarchical Audio–Text Classification with Knowledge Distillation
 
-AHRG-Net is a hierarchical classifier developed for **DCASE 2026 Task 1**, which classifies sound recordings into a Bird Sound Taxonomy (BST). The final E7 system uses frozen CLAP audio and metadata-text embeddings as input and predicts one of 23 leaf classes under five parent classes.
+AHRG-Net is a hierarchical classifier developed for **DCASE 2026 Task 1**, which classifies sound recordings into a Broad Sound Taxonomy (BST). The final E7 system uses frozen CLAP audio and metadata-text embeddings as input and predicts one of 23 leaf classes under five parent classes.
 
 ## Model architecture
 
