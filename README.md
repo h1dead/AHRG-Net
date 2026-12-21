@@ -68,7 +68,7 @@ Executable teacher training and student distillation are not included. The archi
 The archived training used seeds 1821–1823, Adam (`lr=0.001`, `weight_decay=1e-5`), batch size 128, StepLR (step size 20, gamma 0.5), a 100-epoch maximum, and patience 15. Checkpoints were selected by development validation hierarchical F1. Training added Gaussian noise with standard deviation `0.0001`. The `feature_mask_pct=0.7` setting independently zeroed a random number of dimensions in each audio and text vector: uniformly 1 through 358 of the 512 dimensions. Text modality dropout was `0.0`. Teacher targets were in-sample, not out-of-fold.
 
 - [DCASE 2026](https://dcase.community/)
-- [Bird Sound Dataset (BSD)](https://github.com/nttcslab/bird-sound-dataset)
+- [Broad Sound Dataset (BSD)](https://github.com/nttcslab/bird-sound-dataset)
 - [LAION-CLAP](https://github.com/LAION-AI/CLAP)
 
 ## Technical Report
